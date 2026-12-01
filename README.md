@@ -1,5 +1,11 @@
 # Emberwild — Survive the Nights
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/davidfrancis-bit/makefun-survival-game-entry/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/davidfrancis-bit/makefun-survival-game-entry/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+Entry for the [make.fun best survival game bounty](https://make.fun/bounty/best-survival-game-20261130-2200).
+
 A complete 2D top-down survival game, built for the make.fun
 "Make the best survival game" bounty. No libraries, no network, no assets:
 all art is procedural canvas drawing and all sound is synthesized WebAudio.
