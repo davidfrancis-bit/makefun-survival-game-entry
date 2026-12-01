@@ -19,6 +19,12 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// Emberwild — Survive the Nights: entry for best-survival-game-20261130-2200.
+// A top-down 2D survival game: gather wood, stone and berries by day, hold the
+// campfire through the night against the waves.
+const GAME_TITLE = 'Emberwild — Survive the Nights';
+console.log(`Building ${GAME_TITLE} for best-survival-game-20261130-2200`);
+
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
